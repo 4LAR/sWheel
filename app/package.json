@@ -1,0 +1,22 @@
+{
+  "name": "swheel",
+  "version": "1.0.0",
+  "description": "Software for custom steering wheel",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/4LAR/sWheel.git"
+  },
+  "author": "100LAR",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/4LAR/sWheel/issues"
+  },
+  "homepage": "https://github.com/4LAR/sWheel#readme",
+  "devDependencies": {
+    "electron": "^38.2.0"
+  }
+}
